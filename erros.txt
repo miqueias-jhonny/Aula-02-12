@@ -1,0 +1,12 @@
+1 - A função do "id" minúsculo na URL faz bug O JavaScript é fresco com letra maiúscula e minúscula (o parâmetro é "id", mas no fetch usou "ID").
+2 - Falta a função o async/await: o fetch e o .json() demoram pra carregar e o código tenta ler antes de existir.
+3 - Lógica do IF invertida: jogou erro no acerto (resposta.ok). Falta o "!" pro erro ser só se der ruim (!resposta.ok).
+4 - Faltou os parênteses: o correto é resposta.json() com os parênteses no final.
+5 - Variável sumida no catch: usou erro.message no console, mas esqueceu de colocar o (erro) do lado do catch.
+6 - Nome do campo na API: no console.log tá "post.titulo", mas a API manda em inglês ("post.title").
+7 - URL da API incorreta: no código está escrito "jsonplaceholder.urlencoded.com", mas o link correto do servidor é "jsonplaceholder.typicode.com".
+8 - Tratamento de erro quebrado: se a internet cair antes do if, o bloco catch vai travar tentando ler "erro.message" sem a variável existir no escopo.
+
+NA PARTE DO INDEX.HTML
+9 - Está faltando colocar o Idioma "PT-BR" (<html lang="pt-BR">).
+10 - Está faltando link (a tag <script src="..."> para conectar o arquivo JS ao HTML).                                            
